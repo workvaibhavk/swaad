@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu – Swad Biryani</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-logo">Swad <span>Biryani</span></a>
+    <ul class="nav-links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="menu.html">Menu</a></li>
+      <li><a href="outlets.html">Outlets</a></li>
+      <li><a href="tel:8482858588" class="nav-cta">📞 84828 58588</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="outlets.html">Outlets</a>
+    <a href="tel:8482858588">📞 84828 58588</a>
+  </div>
+
+  <div class="page-hero">
+    <h1>Menu</h1>
+    <p>Freshly made · Every day</p>
+  </div>
+
+  <div class="menu-section">
+
+    <h2 class="menu-category-title"><span>🏆</span> Most Popular</h2>
+    <div class="featured-item">
+      <img src="img/item1.png" alt="Hyderabadi Biryani"
+        onerror="this.src='https://via.placeholder.com/200x200/f5c842/1a0a00?text=🍛'">
+      <div class="featured-item-text">
+        <span class="badge">Best Seller</span>
+        <h2>Hyderabadi Biryani</h2>
+        <p>Half ₹80 &nbsp;/&nbsp; Full ₹120</p>
+      </div>
+      <img src="img/item2.png" alt="Sp. Leg Piece Biryani"
+        onerror="this.src='https://via.placeholder.com/200x200/f5c842/1a0a00?text=🍗'">
+      <div class="featured-item-text">
+        <span class="badge">Fan Favourite</span>
+        <h2>Sp. Leg Piece Biryani</h2>
+        <p>Half ₹80 &nbsp;/&nbsp; Full ₹120</p>
+      </div>
+    </div>
+
+    <h2 class="menu-category-title"><span>🍛</span> Biryani</h2>
+    <div class="menu-grid">
+      <div class="card">
+        <img src="img/item1.png" alt="" onerror="this.src='https://via.placeholder.com/180x180/f5c842/1a0a00?text=🍛'">
+        <h3>Hyderabadi Biryani</h3>
+        <p class="price">Half <strong>₹80</strong> &nbsp;|&nbsp; Full <strong>₹120</strong></p>
+      </div>
+      <div class="card">
+        <img src="img/item2.png" alt="" onerror="this.src='https://via.placeholder.com/180x180/f5c842/1a0a00?text=🍗'">
+        <h3>Sp. Leg Piece Biryani</h3>
+        <p class="price">Half <strong>₹80</strong> &nbsp;|&nbsp; Full <strong>₹120</strong></p>
+      </div>
+      <div class="card">
+        <img src="img/item3.png" alt="" onerror="this.src='https://via.placeholder.com/180x180/f5c842/1a0a00?text=🥘'">
+        <h3>Chicken Dum Biryani</h3>
+        <p class="price">Half <strong>₹80</strong> &nbsp;|&nbsp; Full <strong>₹120</strong></p>
+      </div>
+      <div class="card">
+        <img src="img/item4.png" alt="" onerror="this.src='https://via.placeholder.com/180x180/f5c842/1a0a00?text=🍖'">
+        <h3>Boneless Biryani</h3>
+        <p class="price">Half <strong>₹80</strong> &nbsp;|&nbsp; Full <strong>₹120</strong></p>
+      </div>
+      <div class="card">
+        <img src="img/item4.png" alt="" onerror="this.src='https://via.placeholder.com/180x180/f5c842/1a0a00?text=🍚'">
+        <h3>Egg Biryani</h3>
+        <p class="price">Half <strong>₹80</strong> &nbsp;|&nbsp; Full <strong>₹120</strong></p>
+      </div>
+      <div class="card">
+        <img src="img/item4.png" alt="" onerror="this.src='https://via.placeholder.com/180x180/f5c842/1a0a00?text=🌿'">
+        <h3>Veg Biryani</h3>
+        <p class="price">Half <strong>₹80</strong> &nbsp;|&nbsp; Full <strong>₹120</strong></p>
+      </div>
+    </div>
+
+    <h2 class="menu-category-title"><span>🍗</span> Chicken</h2>
+    <div class="menu-grid">
+      <div class="card">
+        <img src="img/item1.png" alt="" onerror="this.src='https://via.placeholder.com/180x180/f5c842/1a0a00?text=🍗'">
+        <h3>Chicken Gravy</h3>
+        <p class="price">Half <strong>₹80</strong> &nbsp;|&nbsp; Full <strong>₹120</strong></p>
+      </div>
+      <div class="card">
+        <img src="img/item2.png" alt="" onerror="this.src='https://via.placeholder.com/180x180/f5c842/1a0a00?text=🥘'">
+        <h3>Chicken Curry</h3>
+        <p class="price">Half <strong>₹80</strong> &nbsp;|&nbsp; Full <strong>₹120</strong></p>
+      </div>
+      <div class="card">
+        <img src="img/item3.png" alt="" onerror="this.src='https://via.placeholder.com/180x180/f5c842/1a0a00?text=🍖'">
+        <h3>Chicken Tikka</h3>
+        <p class="price">Half <strong>₹80</strong> &nbsp;|&nbsp; Full <strong>₹120</strong></p>
+      </div>
+      <div class="card">
+        <img src="img/item4.png" alt="" onerror="this.src='https://via.placeholder.com/180x180/f5c842/1a0a00?text=🍗'">
+        <h3>Sp. Leg Piece</h3>
+        <p class="price">Half <strong>₹80</strong> &nbsp;|&nbsp; Full <strong>₹120</strong></p>
+      </div>
+    </div>
+
+    <h2 class="menu-category-title"><span>🫔</span> Shaurma &amp; Paratha</h2>
+    <div class="menu-grid">
+      <div class="card">
+        <img src="img/item1.png" alt="" onerror="this.src='https://via.placeholder.com/180x180/f5c842/1a0a00?text=🫔'">
+        <h3>Chicken Shaurma</h3>
+        <p class="price">Half <strong>₹80</strong> &nbsp;|&nbsp; Full <strong>₹120</strong></p>
+      </div>
+      <div class="card">
+        <img src="img/item2.png" alt="" onerror="this.src='https://via.placeholder.com/180x180/f5c842/1a0a00?text=🫓'">
+        <h3>Chicken Brota</h3>
+        <p class="price">Half <strong>₹80</strong> &nbsp;|&nbsp; Full <strong>₹120</strong></p>
+      </div>
+      <div class="card">
+        <img src="img/item3.png" alt="" onerror="this.src='https://via.placeholder.com/180x180/f5c842/1a0a00?text=🌯'">
+        <h3>Egg Shaurma</h3>
+        <p class="price">Half <strong>₹80</strong> &nbsp;|&nbsp; Full <strong>₹120</strong></p>
+      </div>
+      <div class="card">
+        <img src="img/item4.png" alt="" onerror="this.src='https://via.placeholder.com/180x180/f5c842/1a0a00?text=🫓'">
+        <h3>Veg Brota</h3>
+        <p class="price">Half <strong>₹80</strong> &nbsp;|&nbsp; Full <strong>₹120</strong></p>
+      </div>
+    </div>
+
+    <h2 class="menu-category-title"><span>👑</span> Swad Special</h2>
+    <div class="featured-item">
+      <img src="img/item1.png" alt="Chicken Raan"
+        onerror="this.src='https://via.placeholder.com/200x200/f5c842/1a0a00?text=🍖'">
+      <div class="featured-item-text">
+        <span class="badge">Signature Dish</span>
+        <h2>Chicken Raan</h2>
+        <p>₹400 only</p>
+      </div>
+      <img src="img/item2.png" alt="Biryani in Kg"
+        onerror="this.src='https://via.placeholder.com/200x200/f5c842/1a0a00?text=🍛'">
+      <div class="featured-item-text">
+        <span class="badge">Bulk Order</span>
+        <h2>Biryani by Kg</h2>
+        <p>Pre-order 3 hrs early</p>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">Swad <span>Biryani</span></div>
+        <p>The New Biryani King in the Town</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navigate</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="outlets.html">Outlets</a>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>📞 84828 58588</p>
+        <p>📍 11 locations across Maharashtra</p>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2024 Swad Biryani. All rights reserved.</div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const m = document.getElementById('mobileMenu');
+      m.style.display = m.style.display === 'flex' ? 'none' : 'flex';
+    }
+  </script>
+</body>
+
+</html>
